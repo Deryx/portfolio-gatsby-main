@@ -82,6 +82,16 @@ const skillGroups = [
 
 const experiences = [
   {
+    role: "Senior Frontend Developer",
+    organization: "EarthCam",
+    dates: "August 2025 – February 2026",
+    details: [
+      "Built React and TypeScript SaaS applications supporting 10,000+ users.",
+      "Cut load times by up to 30% and improved video playback and stream reconnection.",
+    ],
+    stack: "React · TypeScript · JavaScript · CSS",
+  },
+  {
     role: "Software Engineer III",
     organization: "JPMorgan Chase & Co.",
     dates: "December 2017 – May 2025",
@@ -116,7 +126,7 @@ const experiences = [
   {
     role: "Web Developer & Database Administrator",
     organization: "The College of New Rochelle",
-    dates: "2000 – 2016",
+    dates: "",
     details: [
       "Created and maintained the college's early web presence and developed internal applications for facilities requests, student services, and academic workflows.",
       "Built reporting and data processes supporting institutional advancement, operations, and campus administration.",
@@ -144,9 +154,9 @@ const IndexPage = () => (
         <div className="hero-copy">
           <p className="eyebrow">Frontend software engineer</p>
           <h1>Deryx E. Scott</h1>
-          <p className="hero-lede">Building thoughtful, scalable web experiences with React, TypeScript, and JavaScript.</p>
+          <p className="hero-lede">I build fast, accessible, scalable web applications with React, TypeScript, and Next.js.</p>
           <p className="hero-description">
-            I’m a software engineer with more than 20 years of experience creating web applications, modernizing frontend platforms, and turning complex requirements into clear, usable experiences. I care about clean architecture, accessible interfaces, and software that is built to last.
+            I turn complex requirements into clear, usable products, from reusable design systems to the APIs behind them. I care about clean architecture, inclusive interfaces, and code other developers enjoy building on.
           </p>
           <div className="hero-actions">
             <a className="button button-primary" href="#projects">Explore my work <span aria-hidden="true">→</span></a>
@@ -174,8 +184,8 @@ const IndexPage = () => (
       <section className="section-wrap about-section" id="about">
         <div className="section-heading"><p className="eyebrow">A little about me</p><h2>Engineering experience.<br /><span>Curiosity that keeps growing.</span></h2></div>
         <div className="about-copy">
-          <p>My career in web development began with a curiosity about how websites worked and grew into more than two decades of building applications for real people and organizations. I started with foundational web technologies and gradually expanded into enterprise application development, frontend architecture, APIs, databases, and modern JavaScript frameworks.</p>
-          <p>At JPMorgan Chase, I worked on enterprise frontend platforms, building reusable components and helping move legacy Web Component functionality into React. I enjoy the engineering challenges behind that work: understanding an existing system, finding a better path forward, and delivering software that other developers can confidently build on.</p>
+          <p>My path into web development started with wanting to know how websites worked. It grew into building enterprise platforms, internal business tools, and the APIs and databases that support them.</p>
+          <p>At JPMorgan Chase, I built reusable components and helped move legacy Web Components to React. At EarthCam, I worked on React and TypeScript SaaS products, including video playback for a camera monitoring platform. I like understanding an existing system, finding a better path, and leaving it easier to build on.</p>
           <p>Outside of day-to-day development, I enjoy mentoring aspiring engineers, exploring new tools, strength training, and building personal projects—including MySpanishTutor, a language-learning application.</p>
         </div>
       </section>
